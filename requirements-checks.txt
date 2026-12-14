@@ -1,0 +1,8 @@
+numpy==2.5.5
+scikit-learn==1.10.0
+torch==2.15.0
+transformers==5.27.1
+peft==0.22.0
+mantis-tsfm==0.2.0
+pytest==9.2.0
+einops==0.8.2
